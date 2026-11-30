@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project\\c#\\1\\MemoryMatch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\dictionary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\dictionary.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\gamepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\gamepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\gamepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\gamepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|d:\\project\\c#\\1\\memorymatch\\memorymatch\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16D4DA27-3492-FC4D-FC60-0CFFC65BACEE}|MemoryMatch\\MemoryMatch.csproj|solutionrelative:memorymatch\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GamePage.xaml.cs",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\GamePage.xaml.cs",
+              "RelativeDocumentMoniker": "MemoryMatch\\GamePage.xaml.cs",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\GamePage.xaml.cs",
+              "RelativeToolTip": "MemoryMatch\\GamePage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:45:00.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GamePage.xaml",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\GamePage.xaml",
+              "RelativeDocumentMoniker": "MemoryMatch\\GamePage.xaml",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\GamePage.xaml",
+              "RelativeToolTip": "MemoryMatch\\GamePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T10:28:11.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuPage.xaml.cs",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MenuPage.xaml.cs",
+              "RelativeDocumentMoniker": "MemoryMatch\\MenuPage.xaml.cs",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MenuPage.xaml.cs",
+              "RelativeToolTip": "MemoryMatch\\MenuPage.xaml.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAqwF8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:16:50.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuPage.xaml",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MenuPage.xaml",
+              "RelativeDocumentMoniker": "MemoryMatch\\MenuPage.xaml",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MenuPage.xaml",
+              "RelativeToolTip": "MemoryMatch\\MenuPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T10:05:20.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dictionary.xaml",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\Dictionary.xaml",
+              "RelativeDocumentMoniker": "MemoryMatch\\Dictionary.xaml",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\Dictionary.xaml",
+              "RelativeToolTip": "MemoryMatch\\Dictionary.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-30T08:15:26.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MemoryMatch\\MainWindow.xaml",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MainWindow.xaml",
+              "RelativeToolTip": "MemoryMatch\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-29T05:00:27.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MemoryMatch\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Project\\c#\\1\\MemoryMatch\\MemoryMatch\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MemoryMatch\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T05:00:21.684Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
