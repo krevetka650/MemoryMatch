@@ -59,9 +59,10 @@
         </Setter>
     </Style>
 
-    <Style x:Key="Cart" TargetType="Button">
+    <Style x:Key="Card" TargetType="Button">
         <Setter Property="Background" Value="#5da8fc"/>
         <Setter Property="Foreground" Value="#003375"/>
+        <Setter Property="FontFamily" Value="Segoe UI Emoji"/>
         <Setter Property="Template">
             <Setter.Value>
                 <ControlTemplate TargetType="Button">

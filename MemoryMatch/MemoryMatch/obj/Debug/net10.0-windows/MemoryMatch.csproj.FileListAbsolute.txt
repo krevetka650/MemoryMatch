@@ -25,3 +25,4 @@ D:\Project\c#\1\MemoryMatch\MemoryMatch\obj\Debug\net10.0-windows\MenuPage.g.cs
 D:\Project\c#\1\MemoryMatch\MemoryMatch\obj\Debug\net10.0-windows\MenuPage.baml
 D:\Project\c#\1\MemoryMatch\MemoryMatch\obj\Debug\net10.0-windows\GamePage.g.cs
 D:\Project\c#\1\MemoryMatch\MemoryMatch\obj\Debug\net10.0-windows\GamePage.baml
+D:\Project\c#\1\MemoryMatch\MemoryMatch\obj\Debug\net10.0-windows\MemoryMatch.sourcelink.json

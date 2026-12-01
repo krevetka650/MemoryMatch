@@ -45,41 +45,40 @@
                     Content="Menu" Style="{StaticResource Btn}"/>
             </StackPanel>
 
-
             <Border Background="White" Height="437" Width="437" Margin="10"
                     CornerRadius="8">
-                <WrapPanel Orientation="Horizontal" VerticalAlignment="Top" Margin="6">
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                <WrapPanel Orientation="Horizontal" VerticalAlignment="Top" Margin="6" x:Name="CardsPanel">
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
-                    <Button Style="{StaticResource Cart}" Width="100" Height="100" 
+                    <Button Style="{StaticResource Card}" Width="100" Height="100" 
                             Margin="3" Content="?" FontSize="32" FontWeight="Bold"/>
                 </WrapPanel>
             </Border>
