@@ -5,8 +5,9 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:MemoryMatch"
         mc:Ignorable="d"
-        Height="550" Width="800">
-    
+        Height="700" Width="850"
+        MinHeight="600" MinWidth="700">
+
     <Grid>
         <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
     </Grid>

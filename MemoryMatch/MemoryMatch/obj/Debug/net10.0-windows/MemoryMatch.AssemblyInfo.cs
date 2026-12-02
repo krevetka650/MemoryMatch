@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MemoryMatch")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6b6e04b557fa3bde1169903ce39edeb0709c6c2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4a3a6ab8f8032563d3d9cd68b7f64609c762951e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MemoryMatch")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MemoryMatch")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

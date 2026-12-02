@@ -13,7 +13,6 @@ namespace MemoryMatch
         }
         int diffucult = 1;
         int theme = 1;
-        int mode = 1;
 
         private void DiffucultyBtn_Click(object sender, RoutedEventArgs e)
         {
@@ -71,29 +70,9 @@ namespace MemoryMatch
             }
         }
 
-        private void ModeBtn_Click(object sender, RoutedEventArgs e)
-        {
-            if (sender is ToggleButton toggleButton)
-            {
-                switch (toggleButton.Name)
-                {
-                    case "Single":
-                        Single.IsChecked = true;
-                        mode = 1;
-                        Multi.IsChecked = false;
-                        break;
-                    case "Multi":
-                        Single.IsChecked = false;
-                        Multi.IsChecked = true;
-                        mode = 2;
-                        break;
-                }
-            }
-        }
-
         private void StartBtn_Click(object sender, RoutedEventArgs e)
         {
-            NavigationService.Navigate(new GamePage());
+            NavigationService.Navigate(new GamePage(diffucult, theme));
         }
     }
 }
